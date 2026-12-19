@@ -1,0 +1,104 @@
+{
+  "name": "dsh-plastic-memory",
+  "version": "0.2.0",
+  "description": "Memory plugin with built-in governance for DeepSeek Harness",
+  "icon": "./assets/icon.svg",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-memory",
+    "memory",
+    "llm",
+    "plastic-memory"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KKL08/dsh-plastic-memory.git"
+  },
+  "homepage": "https://github.com/KKL08/dsh-plastic-memory#readme",
+  "type": "module",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "assets/icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dependencies": {
+    "yaml": "^2.9.0",
+    "zod": "^4.4.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-agent-instructions": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-storage-domain": ">=0.2.2-rc.1",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh-agent": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-agent-instructions": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-llm": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-session": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-storage-domain": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-system-prompt": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-timeout": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-util-values": "0.2.2-rc.5",
+    "@deepseek-ai/schemastery": "3.19.0",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.2.0",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "~18.3.7",
+    "@vitest/coverage-v8": "3.2.7",
+    "diff": "^9.0.0",
+    "esbuild": "^0.28.2",
+    "fast-check": "^4.9.0",
+    "jsdom": "29.1.1",
+    "oxlint": "1.81.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "optionalDependencies": {
+    "@node-rs/jieba": "2.0.4"
+  },
+  "scripts": {
+    "build": "rm -rf lib && tsc -p tsconfig.build.json && node scripts/build-client.ts",
+    "host:smoke": "bash scripts/host-smoke.sh",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p client",
+    "lint": "oxlint src tests scripts client",
+    "host:contract": "bash scripts/host-contract/run.sh",
+    "bench:storage": "node scripts/bench-storage.ts",
+    "build:client": "node scripts/build-client.ts",
+    "icons:sync": "node scripts/sync-host-icons.ts"
+  }
+}
