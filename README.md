@@ -132,3 +132,22 @@ Agent 的长期记忆也有着相似的宿命：如果只管写入、不管维�
 [MIT License](LICENSE)
 
 如果这个项目对你有帮助，欢迎点个 ⭐ 支持一下。
+
+---
+
+## Four-role fork: install from GitHub
+
+Open **Plugins → Add plugin** in DeepSeek Harness and enter:
+
+https://github.com/thisperplexityuser/dsh-plastic-memory-four-role
+
+Short form:
+
+github:thisperplexityuser/dsh-plastic-memory-four-role
+
+This fork is designed to be installed together with:
+
+https://github.com/thisperplexityuser/dsh-four-role-orchestrator
+
+Fork changes and version pin: see `FOUR-ROLE-PATCH.md`.
+
