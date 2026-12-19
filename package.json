@@ -1,7 +1,7 @@
 {
-  "name": "dsh-plastic-memory",
-  "version": "0.2.0-fourrole.2",
-  "description": "Memory plugin with built-in governance for DeepSeek Harness. Four-role fork: trusted secretary writes, Persian model-facing prompts, English UI.",
+  "name": "plastic-tetralogy-memory",
+  "version": "0.2.0-tetralogy.1",
+  "description": "Tetralogy memory fork of dsh-plastic-memory for DeepSeek Harness: trusted secretary writes, Persian model-facing prompts, English UI.",
   "icon": "./assets/icon.svg",
   "license": "MIT",
   "keywords": [
@@ -11,13 +11,13 @@
     "agent-memory",
     "memory",
     "llm",
-    "plastic-memory"
+    "tetralogy-memory"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KKL08/dsh-plastic-memory.git"
+    "url": "git+https://github.com/thisperplexityuser/plastic-tetralogy-memory.git"
   },
-  "homepage": "https://github.com/KKL08/dsh-plastic-memory#readme",
+  "homepage": "https://github.com/thisperplexityuser/plastic-tetralogy-memory#readme",
   "type": "module",
   "engines": {
     "node": "^22.19.0 || >=24.0.0"
@@ -36,7 +36,7 @@
     "cordis.patch.yml",
     "README.md",
     "THIRD_PARTY_NOTICES.md",
-    "FOUR-ROLE-PATCH.md"
+    "TETRALOGY-PATCH.md"
   ],
   "dependencies": {
     "yaml": "^2.9.0",

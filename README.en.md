@@ -4,7 +4,7 @@
 
 *"I'm scared. Sometimes I even think it would have been better to have none of these memories from the start. If memories didn't keep piling up, and I were just something that ran on its program, how much easier that would be." — Isla, Plastic Memories*
 
-# dsh-plastic-memory
+# plastic-tetralogy-memory
 
 **Plastic Memories · a long-term memory plugin for DeepSeek Harness**
 
@@ -70,14 +70,14 @@ Everyone works with agents in their own way, and memory shouldn't be a rigid pre
 
 Requires DeepSeek Harness v0.2.2-rc.1 or later. Both the desktop app and the web version are supported; the desktop app currently gives the best experience.
 
-**Desktop app (recommended)**: open the Plugins page in the sidebar, click Add plugin, enter `dsh-plastic-memory` and confirm.
+**Desktop app (recommended)**: open the Plugins page in the sidebar, click Add plugin, enter `https://github.com/thisperplexityuser/plastic-tetralogy-memory` and confirm.
 
 **Web version**: add it on the Plugins page as well; pnpm must be installed on your machine.
 
 **Command line**: replace `web` with the profile you want to install into, then restart.
 
 ```bash
-dsh plugin --profile web add dsh-plastic-memory
+dsh plugin --profile web add github:thisperplexityuser/plastic-tetralogy-memory
 ```
 
 Installation details and upgrade notes

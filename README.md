@@ -4,7 +4,7 @@
 
 *“我很害怕。有时候甚至会想，如果从一开始就没有这些回忆就好了。如果记忆不会不断积累，自己只是一个依照程序自动运转的存在，那该有多轻松啊。”——艾拉《可塑性记忆》*
 
-# dsh-plastic-memory
+# plastic-tetralogy-memory
 
 **可塑性记忆 · DeepSeek Harness 的长期记忆插件**
 
@@ -70,14 +70,14 @@
 
 需要 DeepSeek Harness v0.2.2-rc.1 及以上版本。桌面版和 web 版都支持，目前桌面版的体验最佳。
 
-**桌面版（推荐）**：打开侧边栏的「插件」页，点「添加插件」，输入 `dsh-plastic-memory`，确认后安装。
+**桌面版（推荐）**：打开侧边栏的「插件」页，点「添加插件」，输入 `https://github.com/thisperplexityuser/plastic-tetralogy-memory`，确认后安装。
 
 **web 版**：同样在「插件」页添加，需要本机装有 pnpm。
 
 **命令行**：把 `web` 换成你要装进的 Profile 名，装完重启。
 
 ```bash
-dsh plugin --profile web add dsh-plastic-memory
+dsh plugin --profile web add github:thisperplexityuser/plastic-tetralogy-memory
 ```
 
 安装细节和升级说明
@@ -135,19 +135,19 @@ Agent 的长期记忆也有着相似的宿命：如果只管写入、不管维�
 
 ---
 
-## Four-role fork: install from GitHub
+## Tetralogy memory fork: install from GitHub
 
 Open **Plugins → Add plugin** in DeepSeek Harness and enter:
 
-https://github.com/thisperplexityuser/dsh-plastic-memory-four-role
+https://github.com/thisperplexityuser/plastic-tetralogy-memory
 
 Short form:
 
-github:thisperplexityuser/dsh-plastic-memory-four-role
+github:thisperplexityuser/plastic-tetralogy-memory
 
 This fork is designed to be installed together with:
 
-https://github.com/thisperplexityuser/dsh-four-role-orchestrator
+https://github.com/thisperplexityuser/harness-tetralogy
 
-Fork changes and version pin: see `FOUR-ROLE-PATCH.md`.
+Fork changes and version pin: see `TETRALOGY-PATCH.md`.
 

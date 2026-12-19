@@ -1,7 +1,7 @@
-# Four-role fork notes
+# Tetralogy memory fork notes
 
 Base: upstream `dsh-plastic-memory` 0.2.0 (KKL08/dsh-plastic-memory).
-Fork version: `0.2.0-fourrole.2`.
+Fork version: `0.2.0-tetralogy.1`.
 
 ## Changes
 
@@ -18,4 +18,4 @@ Fork version: `0.2.0-fourrole.2`.
 
 ## Maintenance
 
-Pinned to 0.2.0. When rebasing on a newer upstream release, re-apply the trusted-secretary gate patch and the localization changes; keep `package.json` version as `0.2.0-fourrole.2`. Do not commit build artifacts or local deployment paths to this repository.
+Pinned to 0.2.0. When rebasing on a newer upstream release, re-apply the trusted-secretary gate patch and the localization changes; keep the Tetralogy package version line updated. Do not commit build artifacts or local deployment paths to this repository.
